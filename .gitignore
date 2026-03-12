@@ -1,0 +1,20 @@
+# binaries
+reconctl
+recontui
+
+# environment — never commit real keys
+.env
+
+# BBolt database — contains scraped intelligence data
+*.db
+
+# Go build cache
+*.test
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Termux
+.termux
