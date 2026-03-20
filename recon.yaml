@@ -1,0 +1,28 @@
+name: "test-run"
+  workers: 2
+  synthesizer:
+    context: "Testing recon pipeline with public websites"
+    focus:   ["content", "structure", "information"]
+    tone:    "technical"
+
+targets:
+  - url:  "https://example.com"
+    goal: "Extract the main heading, description, and any links present on the page"
+    output:
+      schema:
+        heading:     string
+        description: string
+        links:       array
+    browser:
+      profile:    default
+      javascript: false
+
+  - url:  "https://httpbin.org/json"
+    goal: "Extract all key value pairs from the JSON response"
+    output:
+      schema:
+        keys:   array
+        values: array
+    browser:
+      profile:    default
+      javascript: false
